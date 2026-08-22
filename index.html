@@ -1,13 +1,355 @@
-<!DOCTYPE html>
+
+
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Student Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #1e3a8a;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #93c5fd;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #2563eb;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        /* Profile */
+        .profile {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+            margin-bottom: 30px;
+        }
+
+        .profile h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        .profile p {
+            margin: 8px 0;
+        }
+
+        /* Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .card h3 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* Marks Table */
+        .marks {
+            background: white;
+            padding: 25px;
+            margin-top: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .marks h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        /* Contact */
+        .contact {
+            background: white;
+            padding: 25px;
+            margin-top: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .contact h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1e3a8a;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        /* Mobile */
+        @media (max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <div id="test"></div>
-    abccc
-    <li></li>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Student Portal</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#profile">Profile</a>
+            <a href="#marks">Marks</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <h1>Welcome to My Student Website</h1>
+        <p>Learn • Grow • Succeed</p>
+    </section>
+
+
+    <div class="container">
+
+        <!-- Student Profile -->
+        <section class="profile" id="profile">
+            <h2>Student Profile</h2>
+
+            <p><b>Name:</b> Mazhar Tank</p>
+            <p><b>Course:</b> Bachelor of Computer Applications (BCA)</p>
+            <p><b>Semester:</b> 5th Semester</p>
+            <p><b>College:</b> Dr. Subhash University</p>
+            <p><b>Email:</b> student@example.com</p>
+        </section>
+
+
+        <!-- Information Cards -->
+        <div class="cards">
+
+            <div class="card">
+                <h3>Subjects</h3>
+                <p>6</p>
+            </div>
+
+            <div class="card">
+                <h3>Attendance</h3>
+                <p>85%</p>
+            </div>
+
+            <div class="card">
+                <h3>CGPA</h3>
+                <p>8.2</p>
+            </div>
+
+        </div>
+
+
+        <!-- Marks -->
+        <section class="marks" id="marks">
+
+            <h2>My Marks</h2>
+
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                    <th>Grade</th>
+                </tr>
+
+                <tr>
+                    <td>Python</td>
+                    <td>85</td>
+                    <td>A</td>
+                </tr>
+
+                <tr>
+                    <td>Java</td>
+                    <td>78</td>
+                    <td>B+</td>
+                </tr>
+
+                <tr>
+                    <td>Database</td>
+                    <td>90</td>
+                    <td>A+</td>
+                </tr>
+
+                <tr>
+                    <td>Web Development</td>
+                    <td>88</td>
+                    <td>A</td>
+                </tr>
+            </table>
+
+        </section>
+
+
+        <!-- Contact -->
+        <section class="contact" id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form onsubmit="sendMessage(event)">
+
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <textarea id="message"
+                          placeholder="Enter your message"
+                          rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </section>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Student Portal | All Rights Reserved</p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script>
+
+        function sendMessage(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+
+            alert("Thank you, " + name + "! Your message has been sent.");
+
+        }
+
+    </script>
+
 </body>
 </html>
